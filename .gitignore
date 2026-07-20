@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Virtual environment — never push this
+venv/
+env/
+.venv/
+
+# Database file — optional, exclude to keep repo clean
+shortener.db
+
+# Environment variables — NEVER push this
+.env
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
